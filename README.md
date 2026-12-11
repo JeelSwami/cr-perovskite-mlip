@@ -7,8 +7,9 @@ Mod. Phys. Lett. B (2024), doi:10.1142/S0217984923502287 (arXiv:2308.04090).
 Status (2026-12-11): the zero-shot checks against the published values and
 against open DFT data were inconclusive. A set of 70 new DFT single points
 (Quantum ESPRESSO, PBE) then showed that MACE-MatPES-PBE is too soft for both
-compounds, and fine-tuning it on 56 of those frames removed the error on the
-14 held-out ones. The last two sections have the numbers and the limits.
+compounds, a second set of runs with different pseudopotentials confirmed
+it, and fine-tuning the model on 56 frames removed the error on the 14
+held-out ones. The last two sections have the numbers and the limits.
 
 ## Run
 
@@ -267,14 +268,46 @@ Reading:
    closely (correlation 0.99) but are too small, most of all for YCrO3 near
    equilibrium (slope 0.53), and its bulk moduli are 20 to 30 % low. Its
    YCrO3 energy error grows to 128 meV/atom at the 0.15 Å rattle.
-2. This softening is measured against one DFT setup (these pseudopotentials,
-   60 Ry, 3×2×3). It has not been checked against an independent PBE
-   calculation or against experiment.
+2. The softening does not come from the pseudopotentials: a second set of
+   runs with GBRV ultrasoft pseudopotentials gives the same forces and bulk
+   moduli (next section). Both sets use Quantum ESPRESSO, so an error common
+   to the code is not excluded, and nothing here is compared with experiment.
 3. MACE-MP and CHGNet were trained on PBE+U (U = 3.7 eV on Cr), and the
    reference here is plain PBE. Their errors include that difference, for
    example their 3 % larger volumes, so this table does not rank them.
 4. On the relaxed-cell frames the MatPES-PBE error equals the DFT force
    itself, because those frames are that model's own minimum.
+
+### Independent check with other pseudopotentials
+
+```bash
+cd dft && ./gbrv_check.sh && cd .. && .venv/bin/python gbrv_compare.py
+```
+
+Twelve frames per compound (the relaxed cell, the six volume frames and the
+five 0.03 Å rattles) were recomputed with GBRV ultrasoft pseudopotentials
+(`dft/pseudo_gbrv/`, from www.physics.rutgers.edu/gbrv) in place of the
+pslibrary PAW ones. Everything else is unchanged except the cutoff, 40 / 200
+Ry, which differs from 55 / 275 Ry by at most 0.003 eV/Å in the forces of one
+frame. All 24 runs converged to the same insulating G-type AFM state. Outputs
+are in `dft/gbrv/`, numbers in `results/gbrv_check.json`.
+
+| | LaCrO3 | YCrO3 |
+|---|---|---|
+| Force difference GBRV - PAW on the rattles, mean (eV/Å) | 0.007 | 0.002 |
+| Same, largest component (eV/Å) | 0.032 | 0.013 |
+| Slope of GBRV against PAW forces | 1.009 | 0.999 |
+| Volume at minimum, PAW / GBRV (Å³) | 239.6 / 239.8 | 222.2 / 222.1 |
+| Bulk modulus, PAW / GBRV (GPa) | 182 / 182 | 195 / 195 |
+| MatPES-PBE force slope against PAW / GBRV | 0.71 / 0.70 | 0.53 / 0.53 |
+| MACE-MP force slope against PAW / GBRV | 0.86 / 0.84 | 1.08 / 1.08 |
+| CHGNet force slope against PAW / GBRV | 0.74 / 0.73 | 0.88 / 0.88 |
+
+The two pseudopotential sets agree to about 1 % in the forces and to the
+last digit in the bulk modulus, so the MatPES-PBE softening is the same
+against either reference. The open VASP PBE data of the previous section
+cannot add to this: its only frames with non-zero forces are a cubic 5-atom
+LaCrO3 cell, where the MatPES-PBE slope is 0.93.
 
 ## Fine-tuning MACE-MatPES-PBE (2026-12-11)
 

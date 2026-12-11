@@ -1,0 +1,122 @@
+{
+ "LaCrO3": {
+  "rattle_frames": {
+   "paw_mean_abs_force": 0.2942158753141277,
+   "gbrv_minus_paw_mae": 0.006887780537866399,
+   "gbrv_minus_paw_max": 0.032159101231047815,
+   "gbrv_vs_paw_slope": 1.0093159831688254
+  },
+  "eos_V0_A3_B_GPa": {
+   "paw": [
+    239.6,
+    182
+   ],
+   "gbrv": [
+    239.8,
+    182
+   ]
+  },
+  "mace-mp medium-mpa-0": {
+   "eos_V0_A3_B_GPa": [
+    246.2,
+    170
+   ],
+   "vs_paw": {
+    "force_slope": 0.8561097700785967,
+    "force_mae": 0.10438839042093122
+   },
+   "vs_gbrv": {
+    "force_slope": 0.8431296057751368,
+    "force_mae": 0.11024365887116747
+   }
+  },
+  "mace-matpes-pbe-0": {
+   "eos_V0_A3_B_GPa": [
+    237.2,
+    145
+   ],
+   "vs_paw": {
+    "force_slope": 0.7085658448055885,
+    "force_mae": 0.09562293511462584
+   },
+   "vs_gbrv": {
+    "force_slope": 0.7004596407641765,
+    "force_mae": 0.10067678338709528
+   }
+  },
+  "chgnet 0.3.0": {
+   "eos_V0_A3_B_GPa": [
+    245.7,
+    143
+   ],
+   "vs_paw": {
+    "force_slope": 0.7396665901433538,
+    "force_mae": 0.11039778665699022
+   },
+   "vs_gbrv": {
+    "force_slope": 0.7287924879585458,
+    "force_mae": 0.11638534783200896
+   }
+  }
+ },
+ "YCrO3": {
+  "rattle_frames": {
+   "paw_mean_abs_force": 0.42133794847024736,
+   "gbrv_minus_paw_mae": 0.0018302397853613695,
+   "gbrv_minus_paw_max": 0.01272438954520383,
+   "gbrv_vs_paw_slope": 0.9990829482071245
+  },
+  "eos_V0_A3_B_GPa": {
+   "paw": [
+    222.2,
+    195
+   ],
+   "gbrv": [
+    222.1,
+    195
+   ]
+  },
+  "mace-mp medium-mpa-0": {
+   "eos_V0_A3_B_GPa": [
+    228.7,
+    198
+   ],
+   "vs_paw": {
+    "force_slope": 1.0834404725492233,
+    "force_mae": 0.11032138473934748
+   },
+   "vs_gbrv": {
+    "force_slope": 1.0843896389182375,
+    "force_mae": 0.11080867144831152
+   }
+  },
+  "mace-matpes-pbe-0": {
+   "eos_V0_A3_B_GPa": [
+    216.3,
+    135
+   ],
+   "vs_paw": {
+    "force_slope": 0.5297229924370322,
+    "force_mae": 0.20477422243497623
+   },
+   "vs_gbrv": {
+    "force_slope": 0.5302271316372489,
+    "force_mae": 0.2042257238553728
+   }
+  },
+  "chgnet 0.3.0": {
+   "eos_V0_A3_B_GPa": [
+    228.9,
+    153
+   ],
+   "vs_paw": {
+    "force_slope": 0.880425169204107,
+    "force_mae": 0.0998949303512616
+   },
+   "vs_gbrv": {
+    "force_slope": 0.8812429045403415,
+    "force_mae": 0.09969934824785134
+   }
+  }
+ }
+}
