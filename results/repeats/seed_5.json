@@ -1,0 +1,38 @@
+[
+ {
+  "model": "pretrained",
+  "compound": "LaCrO3",
+  "frames": 7,
+  "dft_mean_abs_force": 0.7962376735952381,
+  "force_mae": 0.1548700968255352,
+  "force_slope": 0.8721133384668946,
+  "rel_energy_mae_meV_atom": 24.90969591673381
+ },
+ {
+  "model": "pretrained",
+  "compound": "YCrO3",
+  "frames": 7,
+  "dft_mean_abs_force": 0.9643833410238095,
+  "force_mae": 0.27134876639183403,
+  "force_slope": 0.8090235006071593,
+  "rel_energy_mae_meV_atom": 48.096947123864354
+ },
+ {
+  "model": "fine-tuned",
+  "compound": "LaCrO3",
+  "frames": 7,
+  "dft_mean_abs_force": 0.7962376735952381,
+  "force_mae": 0.02449452132045342,
+  "force_slope": 0.9816397308700561,
+  "rel_energy_mae_meV_atom": 2.0821366258333893
+ },
+ {
+  "model": "fine-tuned",
+  "compound": "YCrO3",
+  "frames": 7,
+  "dft_mean_abs_force": 0.9643833410238095,
+  "force_mae": 0.028417858881913977,
+  "force_slope": 0.9807939532992823,
+  "rel_energy_mae_meV_atom": 1.1748243967062422
+ }
+]

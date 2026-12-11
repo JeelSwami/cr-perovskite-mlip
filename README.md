@@ -29,6 +29,16 @@ The force slope is the least-squares slope of predicted against DFT force
 components through the origin. A slope below 1 means the model is too soft.
 The energy error is for E minus E of the relaxed-cell frame.
 
+The same over five repeats, each with its own training seed and its own
+random held-out split (mean ± standard deviation of the five):
+
+| Model | Compound | Force MAE (eV/Å) | Force slope | Energy error (meV/atom) |
+|---|---|---|---|---|
+| Pretrained | LaCrO3 | 0.158 ± 0.007 | 0.86 ± 0.01 | 25.9 ± 2.3 |
+| Pretrained | YCrO3 | 0.269 ± 0.010 | 0.79 ± 0.02 | 44.5 ± 3.3 |
+| Fine-tuned | LaCrO3 | 0.023 ± 0.001 | 0.99 ± 0.01 | 1.3 ± 0.7 |
+| Fine-tuned | YCrO3 | 0.028 ± 0.002 | 0.99 ± 0.01 | 1.0 ± 0.2 |
+
 The three models without fine-tuning, on the 28 distorted frames per compound
 and on the seven volume frames:
 
@@ -49,7 +59,8 @@ a pseudopotential artefact.
    frames. The fine-tuning result shows that 56 frames are enough to fit
    these two compounds. It says nothing about other chromites or about
    La1-xCaxCrO3.
-2. One training run with one seed and one split. There are no error bars.
+2. The error bars come from five repeats that all draw on the same 70 frames.
+   They measure the spread over seed and split, not over new structures.
 3. Both DFT sets use Quantum ESPRESSO. An error common to the code is not
    excluded, and nothing is compared with VASP or with experiment.
 4. MACE-MP and CHGNet were trained on PBE+U (U = 3.7 eV on Cr) and the
@@ -89,6 +100,10 @@ themselves works without Quantum ESPRESSO.
 
 ```bash
 .venv/bin/python finetune_data.py && ./finetune.sh && .venv/bin/python score_finetuned.py && .venv/bin/python plot_forces.py
+```
+
+```bash
+./repeat_finetune.sh
 ```
 
 ## The DFT set (2026-12-11)
@@ -296,6 +311,26 @@ fit to the seven volume frames gives 240.3 Å³ and 179 GPa for LaCrO3 and
 223.6 Å³ and 191 GPa for YCrO3, against 239.6 / 182 and 222.2 / 195 from DFT.
 Six of those seven frames per compound were in the training set, so this is
 a consistency check, not a test.
+
+### Repeats
+
+```bash
+./repeat_finetune.sh
+```
+
+Five more fine-tunes, each with a different training seed (1 to 5) and a
+different random held-out split: 7 frames per compound, with the same number
+of each kind of distortion as in the main run. They run in parallel and stop
+after the 60 first-stage epochs, which is where the scored model of the main
+run comes from. The pretrained model is scored on each split too, so its
+numbers vary as well. The held-out frame numbers are in
+`results/repeats/seed_*.split`, the scores per seed in
+`results/repeats/seed_*.json` and the summary in
+`results/finetune_repeats.json`.
+
+Across the five repeats the fine-tuned force MAE lies between 0.022 and 0.029
+eV/Å and the force slope between 0.98 and 1.01. The pretrained force MAE lies
+between 0.147 and 0.275 eV/Å and its slope between 0.76 and 0.87.
 
 The limits of this result are listed at the top.
 

@@ -2,7 +2,7 @@
 
 Force MAE, force slope (1 = right stiffness) and error of E - E(relaxed cell)
 per atom, per compound. Writes results/finetune_test.json.
-Usage: python score_finetuned.py [fine-tuned model, default finetune/matpes-pbe-ft.model]
+Usage: python score_finetuned.py [fine-tuned model, default finetune/matpes-pbe-ft.model] [output json] [data folder, default dft]
 """
 import json
 import os
@@ -19,8 +19,9 @@ warnings.filterwarnings("ignore")
 def main():
     tuned = sys.argv[1] if len(sys.argv) > 1 else "finetune/matpes-pbe-ft.model"
     models = {"pretrained": os.path.expanduser("~/.cache/mace/MACEmatpespbeomatftmodel"), "fine-tuned": tuned}
-    test = read("dft/test.extxyz", ":")
-    eq = {a.info["id"][:-4]: a for a in read("dft/train.extxyz", ":") if a.info["id"].endswith("_000")}
+    data = sys.argv[3] if len(sys.argv) > 3 else "dft"
+    test = read(f"{data}/test.extxyz", ":")
+    eq = {a.info["id"][:-4]: a for a in read(f"{data}/train.extxyz", ":") if a.info["id"].endswith("_000")}
     out = []
     for name, path in models.items():
         calc = MACECalculator(model_paths=path, device="cpu", default_dtype="float64")
@@ -48,7 +49,7 @@ def main():
             out.append(row)
             print(f"{name:10s} {compound:7s} n={len(frames)} |F_dft|={row['dft_mean_abs_force']:.3f}  "
                   f"F MAE {row['force_mae']:.3f}  slope {row['force_slope']:.2f}  E {row['rel_energy_mae_meV_atom']:.1f}")
-    json.dump(out, open("results/finetune_test.json", "w"), indent=1)
+    json.dump(out, open(sys.argv[2] if len(sys.argv) > 2 else "results/finetune_test.json", "w"), indent=1)
 
 
 if __name__ == "__main__":
