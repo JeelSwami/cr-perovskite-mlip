@@ -1,0 +1,19 @@
+{
+  "source": "Swami, Dixit, Tiwari, Mod. Phys. Lett. B (2024), doi:10.1142/S0217984923502287; values read from arXiv:2308.04090",
+  "method": "Quantum ESPRESSO, PBE, PAW, G-type AFM, Pnma, 6x6x6 k-grid; cutoff 480 eV (LaCrO3), 440 eV (YCrO3)",
+  "note": "The text says lattice parameter a was optimised. The benchmark keeps the published b/a and c/a ratios. c for LaCrO3 as given in the text.",
+  "LaCrO3": {
+    "a": 5.6093, "b": 7.8846, "c": 5.5646,
+    "CrO_axial": 2.0254, "CrO_eq": [2.0299, 2.0261],
+    "CrOCr_axial": 159.512, "CrOCr_eq": 159.249,
+    "Cr_moment_U0": 2.90, "Cr_moment_U4.3": 3.18,
+    "start_entry": "cfg6-fxt"
+  },
+  "YCrO3": {
+    "a": 5.5564, "b": 7.8102, "c": 5.5124,
+    "CrO_axial": 2.0449, "CrO_eq": [2.0384, 2.0390],
+    "CrOCr_axial": 145.430, "CrOCr_eq": 147.396,
+    "Cr_moment_U0": 2.94, "Cr_moment_U4.3": 3.21,
+    "start_entry": "tCp_GgwT"
+  }
+}

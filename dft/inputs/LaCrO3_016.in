@@ -1,0 +1,59 @@
+&CONTROL
+  calculation = 'scf'
+  prefix = 'LaCrO3_016'
+  pseudo_dir = './pseudo'
+  outdir = './tmp/LaCrO3_016'
+  tprnfor = .true.
+  tstress = .true.
+  disk_io = 'none'
+/
+&SYSTEM
+  ibrav = 0
+  nat = 20
+  ntyp = 4
+  ecutwfc = 60
+  ecutrho = 480
+  nspin = 2
+  starting_magnetization(2) = 0.5
+  starting_magnetization(3) = -0.5
+  occupations = 'smearing'
+  smearing = 'gaussian'
+  degauss = 0.005
+/
+&ELECTRONS
+  conv_thr = 1.0d-8
+  mixing_beta = 0.3
+  electron_maxstep = 200
+/
+ATOMIC_SPECIES
+  La 138.905 La.pbe-spfn-kjpaw_psl.1.0.0.UPF
+  Cr1 51.996 Cr.pbe-spn-kjpaw_psl.1.0.0.UPF
+  Cr2 51.996 Cr.pbe-spn-kjpaw_psl.1.0.0.UPF
+  O 15.999 O.pbe-n-kjpaw_psl.1.0.0.UPF
+CELL_PARAMETERS angstrom
+  0.00000098 5.49998017 0.00000907
+  -0.00000555 -0.00001284 7.78069291
+  5.54297098 -0.00000099 0.00000395
+ATOMIC_POSITIONS angstrom
+  La  0.20826824 5.47760016 1.94406726
+  La  2.98187162 2.77995045 1.97357122
+  La  2.61820839 2.69070044 5.81836701
+  La  5.35241555 0.00617006 5.84538210
+  Cr1 2.79142676 0.00643410 3.88135977
+  Cr1 -0.00457730 2.71359222 7.77676102
+  Cr2 -0.01244815 2.76359543 3.90934011
+  Cr2 2.72441908 5.50190056 -0.01930888
+  O   2.83019860 5.05786869 5.90824384
+  O   0.01314943 3.14231045 5.77557826
+  O   5.48171844 2.37045591 1.91678981
+  O   2.74949517 0.50186248 1.95604147
+  O   3.96410108 1.58425695 4.21888715
+  O   1.20142783 1.19883212 7.51977010
+  O   4.38224695 4.35955487 3.65758034
+  O   1.56364736 3.93596079 0.33578802
+  O   1.54525930 3.94884236 3.59210996
+  O   4.36986767 4.32911416 0.30297852
+  O   1.12085492 1.21050441 4.18424233
+  O   3.95082684 1.54483304 7.46500819
+K_POINTS automatic
+  3 2 3 0 0 0

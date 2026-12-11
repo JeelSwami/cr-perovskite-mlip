@@ -1,0 +1,327 @@
+.venv/lib/python3.12/site-packages/e3nn/o3/_wigner.py:10: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  _Jd, _W3j_flat, _W3j_indices = torch.load(os.path.join(os.path.dirname(__file__), 'constants.pt'))
+.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+.venv/lib/python3.12/site-packages/mace/cli/run_train.py:87: FutureWarning: MACE v1.0 replaces --energy_key: property-key convention of the observable spec. See the MACE v1.0 migration guide.
+  _warn_about_v1_removals(parser, args)
+MACE v1.0 replaces --energy_key: property-key convention of the observable spec. See the MACE v1.0 migration guide.
+.venv/lib/python3.12/site-packages/mace/cli/run_train.py:87: FutureWarning: MACE v1.0 replaces --forces_key: property-key convention of the observable spec. See the MACE v1.0 migration guide.
+  _warn_about_v1_removals(parser, args)
+MACE v1.0 replaces --forces_key: property-key convention of the observable spec. See the MACE v1.0 migration guide.
+.venv/lib/python3.12/site-packages/mace/cli/run_train.py:87: FutureWarning: MACE v1.0 replaces --loss: the 11 named schemes become loss-composition presets over the 10 loss classes of. See the MACE v1.0 migration guide.
+  _warn_about_v1_removals(parser, args)
+MACE v1.0 replaces --loss: the 11 named schemes become loss-composition presets over the 10 loss classes of. See the MACE v1.0 migration guide.
+.venv/lib/python3.12/site-packages/mace/cli/run_train.py:87: FutureWarning: MACE v1.0 replaces --compute_stress: the observable spec drives this: an observable that is declared is computed, and one that is not is not. See the MACE v1.0 migration guide.
+  _warn_about_v1_removals(parser, args)
+MACE v1.0 replaces --compute_stress: the observable spec drives this: an observable that is declared is computed, and one that is not is not. See the MACE v1.0 migration guide.
+.venv/lib/python3.12/site-packages/mace/cli/run_train.py:87: FutureWarning: MACE v1.0 replaces --swa: stage two becomes a preset second stage of an arbitrary-stage schedule. See the MACE v1.0 migration guide.
+  _warn_about_v1_removals(parser, args)
+MACE v1.0 replaces --swa: stage two becomes a preset second stage of an arbitrary-stage schedule. See the MACE v1.0 migration guide.
+.venv/lib/python3.12/site-packages/mace/cli/run_train.py:87: FutureWarning: MACE v1.0 replaces --start_swa: stage two becomes a preset second stage of an arbitrary-stage schedule. See the MACE v1.0 migration guide.
+  _warn_about_v1_removals(parser, args)
+MACE v1.0 replaces --start_swa: stage two becomes a preset second stage of an arbitrary-stage schedule. See the MACE v1.0 migration guide.
+.venv/lib/python3.12/site-packages/mace/cli/run_train.py:87: FutureWarning: MACE v1.0 replaces --default_dtype: it becomes PrecisionConfig. See the MACE v1.0 migration guide.
+  _warn_about_v1_removals(parser, args)
+MACE v1.0 replaces --default_dtype: it becomes PrecisionConfig. See the MACE v1.0 migration guide.
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+2026-12-11 14:40:14.321 INFO: ===========VERIFYING SETTINGS===========
+2026-12-11 14:40:14.321 INFO: Stage Two is activated as start_stage_two was defined
+2026-12-11 14:40:14.321 INFO: MACE version: 0.3.17
+2026-12-11 14:40:14.321 INFO: Using CPU
+.venv/lib/python3.12/site-packages/mace/cli/run_train.py:219: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  model_foundation = torch.load(
+.venv/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+.venv/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+.venv/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+2026-12-11 14:40:14.432 INFO: Using foundation model ~/.cache/mace/MACEmatpespbeomatftmodel as initial checkpoint.
+2026-12-11 14:40:14.432 INFO: ===========LOADING INPUT DATA===========
+2026-12-11 14:40:14.432 INFO: Using heads: ['Default']
+2026-12-11 14:40:14.432 INFO: Using the key specifications to parse data:
+2026-12-11 14:40:14.432 INFO: Default: KeySpecification(info_keys={'energy': 'REF_energy', 'stress': 'REF_stress', 'virials': 'REF_virials', 'dipole': 'dipole', 'head': 'head', 'elec_temp': 'elec_temp', 'total_charge': 'total_charge', 'polarizability': 'polarizability', 'total_spin': 'total_spin'}, arrays_keys={'forces': 'REF_forces', 'charges': 'REF_charges', 'magmom': 'REF_magmom', 'magforces': 'REF_magforces'})
+2026-12-11 14:40:14.432 INFO: =============    Processing head Default     ===========
+2026-12-11 14:40:14.445 INFO: Training set 1/1 [energy: 56, stress: 0, virials: 0, dipole components: 0, head: 56, elec_temp: 0, total_charge: 0, polarizability: 0, total_spin: 0, forces: 56, charges: 0, magmom: 0, magforces: 0]
+2026-12-11 14:40:14.445 INFO: Total Training set [energy: 56, stress: 0, virials: 0, dipole components: 0, head: 56, elec_temp: 0, total_charge: 0, polarizability: 0, total_spin: 0, forces: 56, charges: 0, magmom: 0, magforces: 0]
+2026-12-11 14:40:14.445 INFO: No validation set provided, splitting training data instead.
+2026-12-11 14:40:14.445 INFO: Using random 10% of training set for validation with following indices: [46, 18, 13, 38, 51]
+2026-12-11 14:40:14.446 INFO: Random Split Training set [energy: 51, stress: 0, virials: 0, dipole components: 0, head: 51, elec_temp: 0, total_charge: 0, polarizability: 0, total_spin: 0, forces: 51, charges: 0, magmom: 0, magforces: 0]
+2026-12-11 14:40:14.446 INFO: Random Split Validation set [energy: 5, stress: 0, virials: 0, dipole components: 0, head: 5, elec_temp: 0, total_charge: 0, polarizability: 0, total_spin: 0, forces: 5, charges: 0, magmom: 0, magforces: 0]
+2026-12-11 14:40:14.449 INFO: Test set 1/1 [energy: 14, stress: 0, virials: 0, dipole components: 0, head: 14, elec_temp: 0, total_charge: 0, polarizability: 0, total_spin: 0, forces: 14, charges: 0, magmom: 0, magforces: 0]
+2026-12-11 14:40:14.449 INFO: Total Test set [energy: 14, stress: 0, virials: 0, dipole components: 0, head: 14, elec_temp: 0, total_charge: 0, polarizability: 0, total_spin: 0, forces: 14, charges: 0, magmom: 0, magforces: 0]
+2026-12-11 14:40:14.449 INFO: Total number of configurations: train=51, valid=5, tests=[Default_Default: 14],
+2026-12-11 14:40:14.449 WARNING: Validation batch size (10) is larger than the number of validation data (5)
+2026-12-11 14:40:14.449 INFO: Atomic Numbers used: [np.int64(8), np.int64(24), np.int64(39), np.int64(57)]
+2026-12-11 14:40:14.449 INFO: Atomic Energies used (z: eV) for head Default: {8: -1.54690765, 24: -5.44620624, 39: -2.25679622, 57: -0.62794477}
+2026-12-11 14:40:14.449 INFO: Processing datasets for head 'Default'
+2026-12-11 14:40:14.464 INFO: Combining 1 list datasets for head 'Default'
+2026-12-11 14:40:14.466 INFO: Head 'Default' training dataset size: 51
+2026-12-11 14:40:14.466 INFO: Computing average number of neighbors
+.venv/lib/python3.12/site-packages/torch/utils/data/dataloader.py:759: UserWarning: 'pin_memory' argument is set as true but not supported on MPS now, device pinned memory won't be used.
+  super().__init__(loader)
+2026-12-11 14:40:14.484 INFO: Average number of neighbors: 80.375
+2026-12-11 14:40:14.484 INFO: During training the following quantities will be reported: energy, forces
+2026-12-11 14:40:14.484 INFO: ===========MODEL DETAILS===========
+2026-12-11 14:40:14.489 INFO: Loading FOUNDATION model
+2026-12-11 14:40:14.489 INFO: Using filtered elements: [np.int64(8), np.int64(24), np.int64(39), np.int64(57)]
+2026-12-11 14:40:14.489 INFO: Model configuration extracted from foundation model
+2026-12-11 14:40:14.489 INFO: Using weighted loss function for fine-tuning
+2026-12-11 14:40:14.489 INFO: Message passing with hidden irreps 128x0e+128x1o)
+2026-12-11 14:40:14.489 INFO: 2 layers, each with correlation order: 3 (body order: 4) and spherical harmonics up to: l=3
+2026-12-11 14:40:14.489 INFO: Radial cutoff: 6.0 A (total receptive field for each atom: 12.0 A)
+2026-12-11 14:40:14.489 INFO: Distance transform for radial basis functions: Agnesi
+.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+~/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/ast.py:407: UserWarning: The TorchScript type system doesn't support instance-level annotations on empty non-base types in `__init__`. Instead, either 1) use a type annotation in the class body, or 2) wrap the type in `torch.jit.Attribute`.
+  return visitor(node)
+.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+~/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/ast.py:407: UserWarning: The TorchScript type system doesn't support instance-level annotations on empty non-base types in `__init__`. Instead, either 1) use a type annotation in the class body, or 2) wrap the type in `torch.jit.Attribute`.
+  return visitor(node)
+.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+~/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/ast.py:407: UserWarning: The TorchScript type system doesn't support instance-level annotations on empty non-base types in `__init__`. Instead, either 1) use a type annotation in the class body, or 2) wrap the type in `torch.jit.Attribute`.
+  return visitor(node)
+.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+~/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/ast.py:407: UserWarning: The TorchScript type system doesn't support instance-level annotations on empty non-base types in `__init__`. Instead, either 1) use a type annotation in the class body, or 2) wrap the type in `torch.jit.Attribute`.
+  return visitor(node)
+.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+~/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/ast.py:407: UserWarning: The TorchScript type system doesn't support instance-level annotations on empty non-base types in `__init__`. Instead, either 1) use a type annotation in the class body, or 2) wrap the type in `torch.jit.Attribute`.
+  return visitor(node)
+.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+~/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/ast.py:407: UserWarning: The TorchScript type system doesn't support instance-level annotations on empty non-base types in `__init__`. Instead, either 1) use a type annotation in the class body, or 2) wrap the type in `torch.jit.Attribute`.
+  return visitor(node)
+.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+~/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/ast.py:407: UserWarning: The TorchScript type system doesn't support instance-level annotations on empty non-base types in `__init__`. Instead, either 1) use a type annotation in the class body, or 2) wrap the type in `torch.jit.Attribute`.
+  return visitor(node)
+.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+~/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/ast.py:407: UserWarning: The TorchScript type system doesn't support instance-level annotations on empty non-base types in `__init__`. Instead, either 1) use a type annotation in the class body, or 2) wrap the type in `torch.jit.Attribute`.
+  return visitor(node)
+.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+~/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/ast.py:407: UserWarning: The TorchScript type system doesn't support instance-level annotations on empty non-base types in `__init__`. Instead, either 1) use a type annotation in the class body, or 2) wrap the type in `torch.jit.Attribute`.
+  return visitor(node)
+.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+~/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/ast.py:407: UserWarning: The TorchScript type system doesn't support instance-level annotations on empty non-base types in `__init__`. Instead, either 1) use a type annotation in the class body, or 2) wrap the type in `torch.jit.Attribute`.
+  return visitor(node)
+.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+~/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/ast.py:407: UserWarning: The TorchScript type system doesn't support instance-level annotations on empty non-base types in `__init__`. Instead, either 1) use a type annotation in the class body, or 2) wrap the type in `torch.jit.Attribute`.
+  return visitor(node)
+.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+~/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/ast.py:407: UserWarning: The TorchScript type system doesn't support instance-level annotations on empty non-base types in `__init__`. Instead, either 1) use a type annotation in the class body, or 2) wrap the type in `torch.jit.Attribute`.
+  return visitor(node)
+.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+~/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/ast.py:407: UserWarning: The TorchScript type system doesn't support instance-level annotations on empty non-base types in `__init__`. Instead, either 1) use a type annotation in the class body, or 2) wrap the type in `torch.jit.Attribute`.
+  return visitor(node)
+.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+~/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/ast.py:407: UserWarning: The TorchScript type system doesn't support instance-level annotations on empty non-base types in `__init__`. Instead, either 1) use a type annotation in the class body, or 2) wrap the type in `torch.jit.Attribute`.
+  return visitor(node)
+2026-12-11 14:40:14.802 INFO: ===========OPTIMIZER INFORMATION===========
+2026-12-11 14:40:14.802 INFO: Using ADAM as parameter optimizer
+2026-12-11 14:40:14.802 INFO: Batch size: 4
+2026-12-11 14:40:14.802 INFO: Using Exponential Moving Average with decay: 0.99
+2026-12-11 14:40:14.802 INFO: Number of gradient updates: 1275
+2026-12-11 14:40:14.803 INFO: Learning rate: 0.001, weight decay: 5e-07
+2026-12-11 14:40:14.803 INFO: WeightedEnergyForcesLoss(energy_weight=1.000, forces_weight=10.000)
+2026-12-11 14:40:14.803 INFO: === Layer's learning rates ===
+2026-12-11 14:40:14.803 INFO: Param group 0: lr = 0.001
+2026-12-11 14:40:14.803 INFO: Param group 1: lr = 0.001
+2026-12-11 14:40:14.803 INFO: Param group 2: lr = 0.001
+2026-12-11 14:40:14.803 INFO: Param group 3: lr = 0.001
+2026-12-11 14:40:14.803 INFO: Param group 4: lr = 0.001
+2026-12-11 14:40:14.803 INFO: Stage Two (after 60 epochs) with loss function: WeightedEnergyForcesLoss(energy_weight=1000.000, forces_weight=100.000), with energy weight : 1000.0, forces weight : 100.0 and learning rate : 0.001
+.venv/lib/python3.12/site-packages/torch/jit/_serialization.py:89: FutureWarning: `torch.jit.save` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+.venv/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+2026-12-11 14:40:14.824 INFO: Using gradient clipping with tolerance=10.000
+2026-12-11 14:40:14.824 INFO: 
+2026-12-11 14:40:14.824 INFO: ===========TRAINING===========
+2026-12-11 14:40:14.824 INFO: Started training, reporting errors on validation set
+2026-12-11 14:40:14.824 INFO: Loss metrics on validation set
+.venv/lib/python3.12/site-packages/torch/utils/data/dataloader.py:759: UserWarning: 'pin_memory' argument is set as true but not supported on MPS now, device pinned memory won't be used.
+  super().__init__(loader)
+2026-12-11 14:40:15.192 INFO: Initial: head: Default, loss=0.25512182, RMSE_E_per_atom=   43.28 meV, RMSE_F=  356.89 meV / A
+2026-12-11 14:40:25.610 INFO: Epoch 0: head: Default, loss=0.01376503, RMSE_E_per_atom=   18.25 meV, RMSE_F=   82.76 meV / A
+2026-12-11 14:40:36.139 INFO: Epoch 1: head: Default, loss=0.00698195, RMSE_E_per_atom=   41.46 meV, RMSE_F=   57.61 meV / A
+2026-12-11 14:40:49.419 INFO: Epoch 2: head: Default, loss=0.00573489, RMSE_E_per_atom=   21.37 meV, RMSE_F=   53.12 meV / A
+2026-12-11 14:41:04.412 INFO: Epoch 3: head: Default, loss=0.00531420, RMSE_E_per_atom=   11.62 meV, RMSE_F=   51.42 meV / A
+2026-12-11 14:41:17.009 INFO: Epoch 4: head: Default, loss=0.00289909, RMSE_E_per_atom=    5.41 meV, RMSE_F=   38.03 meV / A
+2026-12-11 14:41:29.563 INFO: Epoch 5: head: Default, loss=0.00265338, RMSE_E_per_atom=    1.91 meV, RMSE_F=   36.42 meV / A
+2026-12-11 14:41:38.764 INFO: Epoch 6: head: Default, loss=0.00276864, RMSE_E_per_atom=    2.70 meV, RMSE_F=   37.20 meV / A
+2026-12-11 14:41:47.916 INFO: Epoch 7: head: Default, loss=0.00247819, RMSE_E_per_atom=    1.83 meV, RMSE_F=   35.20 meV / A
+2026-12-11 14:41:57.469 INFO: Epoch 8: head: Default, loss=0.00227455, RMSE_E_per_atom=    2.68 meV, RMSE_F=   33.71 meV / A
+2026-12-11 14:42:06.653 INFO: Epoch 9: head: Default, loss=0.00211691, RMSE_E_per_atom=    1.83 meV, RMSE_F=   32.53 meV / A
+2026-12-11 14:42:15.859 INFO: Epoch 10: head: Default, loss=0.00213791, RMSE_E_per_atom=    3.06 meV, RMSE_F=   32.68 meV / A
+2026-12-11 14:42:25.038 INFO: Epoch 11: head: Default, loss=0.00186307, RMSE_E_per_atom=    1.18 meV, RMSE_F=   30.52 meV / A
+2026-12-11 14:42:34.254 INFO: Epoch 12: head: Default, loss=0.00213514, RMSE_E_per_atom=    3.18 meV, RMSE_F=   32.66 meV / A
+2026-12-11 14:42:43.440 INFO: Epoch 13: head: Default, loss=0.00209271, RMSE_E_per_atom=    2.85 meV, RMSE_F=   32.33 meV / A
+2026-12-11 14:42:52.625 INFO: Epoch 14: head: Default, loss=0.00190765, RMSE_E_per_atom=    1.26 meV, RMSE_F=   30.88 meV / A
+2026-12-11 14:43:01.797 INFO: Epoch 15: head: Default, loss=0.00186519, RMSE_E_per_atom=    3.14 meV, RMSE_F=   30.52 meV / A
+2026-12-11 14:43:10.964 INFO: Epoch 16: head: Default, loss=0.00213242, RMSE_E_per_atom=    4.42 meV, RMSE_F=   32.62 meV / A
+2026-12-11 14:43:20.149 INFO: Epoch 17: head: Default, loss=0.00189006, RMSE_E_per_atom=    1.95 meV, RMSE_F=   30.74 meV / A
+2026-12-11 14:43:29.332 INFO: Epoch 18: head: Default, loss=0.00202925, RMSE_E_per_atom=    2.03 meV, RMSE_F=   31.85 meV / A
+2026-12-11 14:43:38.517 INFO: Epoch 19: head: Default, loss=0.00191402, RMSE_E_per_atom=    1.52 meV, RMSE_F=   30.93 meV / A
+2026-12-11 14:43:47.668 INFO: Epoch 20: head: Default, loss=0.00176255, RMSE_E_per_atom=    1.73 meV, RMSE_F=   29.68 meV / A
+2026-12-11 14:43:56.855 INFO: Epoch 21: head: Default, loss=0.00173545, RMSE_E_per_atom=    3.29 meV, RMSE_F=   29.44 meV / A
+2026-12-11 14:44:06.056 INFO: Epoch 22: head: Default, loss=0.00179223, RMSE_E_per_atom=    2.90 meV, RMSE_F=   29.92 meV / A
+2026-12-11 14:44:15.427 INFO: Epoch 23: head: Default, loss=0.00177956, RMSE_E_per_atom=    2.87 meV, RMSE_F=   29.82 meV / A
+2026-12-11 14:44:24.584 INFO: Epoch 24: head: Default, loss=0.00164541, RMSE_E_per_atom=    2.24 meV, RMSE_F=   28.67 meV / A
+2026-12-11 14:44:33.771 INFO: Epoch 25: head: Default, loss=0.00161818, RMSE_E_per_atom=    2.25 meV, RMSE_F=   28.44 meV / A
+2026-12-11 14:44:42.954 INFO: Epoch 26: head: Default, loss=0.00168077, RMSE_E_per_atom=    1.73 meV, RMSE_F=   28.98 meV / A
+2026-12-11 14:44:52.134 INFO: Epoch 27: head: Default, loss=0.00162920, RMSE_E_per_atom=    1.03 meV, RMSE_F=   28.54 meV / A
+2026-12-11 14:45:01.309 INFO: Epoch 28: head: Default, loss=0.00159720, RMSE_E_per_atom=    0.93 meV, RMSE_F=   28.26 meV / A
+2026-12-11 14:45:10.511 INFO: Epoch 29: head: Default, loss=0.00160632, RMSE_E_per_atom=    0.92 meV, RMSE_F=   28.34 meV / A
+2026-12-11 14:45:19.749 INFO: Epoch 30: head: Default, loss=0.00156773, RMSE_E_per_atom=    0.66 meV, RMSE_F=   28.00 meV / A
+2026-12-11 14:45:28.932 INFO: Epoch 31: head: Default, loss=0.00153664, RMSE_E_per_atom=    0.63 meV, RMSE_F=   27.72 meV / A
+2026-12-11 14:45:38.090 INFO: Epoch 32: head: Default, loss=0.00151494, RMSE_E_per_atom=    0.67 meV, RMSE_F=   27.52 meV / A
+2026-12-11 14:45:47.273 INFO: Epoch 33: head: Default, loss=0.00152617, RMSE_E_per_atom=    1.14 meV, RMSE_F=   27.62 meV / A
+2026-12-11 14:45:56.456 INFO: Epoch 34: head: Default, loss=0.00153050, RMSE_E_per_atom=    1.39 meV, RMSE_F=   27.66 meV / A
+2026-12-11 14:46:05.644 INFO: Epoch 35: head: Default, loss=0.00150694, RMSE_E_per_atom=    0.64 meV, RMSE_F=   27.45 meV / A
+2026-12-11 14:46:14.819 INFO: Epoch 36: head: Default, loss=0.00151585, RMSE_E_per_atom=    1.07 meV, RMSE_F=   27.53 meV / A
+2026-12-11 14:46:23.979 INFO: Epoch 37: head: Default, loss=0.00148623, RMSE_E_per_atom=    0.82 meV, RMSE_F=   27.26 meV / A
+2026-12-11 14:46:33.164 INFO: Epoch 38: head: Default, loss=0.00148640, RMSE_E_per_atom=    0.91 meV, RMSE_F=   27.26 meV / A
+2026-12-11 14:46:42.326 INFO: Epoch 39: head: Default, loss=0.00148202, RMSE_E_per_atom=    0.85 meV, RMSE_F=   27.22 meV / A
+2026-12-11 14:46:51.518 INFO: Epoch 40: head: Default, loss=0.00151099, RMSE_E_per_atom=    1.16 meV, RMSE_F=   27.48 meV / A
+2026-12-11 14:47:00.675 INFO: Epoch 41: head: Default, loss=0.00147423, RMSE_E_per_atom=    0.65 meV, RMSE_F=   27.15 meV / A
+2026-12-11 14:47:09.871 INFO: Epoch 42: head: Default, loss=0.00144033, RMSE_E_per_atom=    0.83 meV, RMSE_F=   26.83 meV / A
+2026-12-11 14:47:19.096 INFO: Epoch 43: head: Default, loss=0.00143897, RMSE_E_per_atom=    0.99 meV, RMSE_F=   26.82 meV / A
+2026-12-11 14:47:28.282 INFO: Epoch 44: head: Default, loss=0.00142865, RMSE_E_per_atom=    0.65 meV, RMSE_F=   26.73 meV / A
+2026-12-11 14:47:37.484 INFO: Epoch 45: head: Default, loss=0.00139395, RMSE_E_per_atom=    1.05 meV, RMSE_F=   26.40 meV / A
+2026-12-11 14:47:46.661 INFO: Epoch 46: head: Default, loss=0.00134120, RMSE_E_per_atom=    1.07 meV, RMSE_F=   25.89 meV / A
+2026-12-11 14:47:55.851 INFO: Epoch 47: head: Default, loss=0.00127606, RMSE_E_per_atom=    0.43 meV, RMSE_F=   25.26 meV / A
+2026-12-11 14:48:05.023 INFO: Epoch 48: head: Default, loss=0.00126883, RMSE_E_per_atom=    0.56 meV, RMSE_F=   25.19 meV / A
+2026-12-11 14:48:14.229 INFO: Epoch 49: head: Default, loss=0.00126429, RMSE_E_per_atom=    0.76 meV, RMSE_F=   25.14 meV / A
+2026-12-11 14:48:23.433 INFO: Epoch 50: head: Default, loss=0.00124207, RMSE_E_per_atom=    0.96 meV, RMSE_F=   24.92 meV / A
+2026-12-11 14:48:32.619 INFO: Epoch 51: head: Default, loss=0.00123090, RMSE_E_per_atom=    0.82 meV, RMSE_F=   24.81 meV / A
+2026-12-11 14:48:41.783 INFO: Epoch 52: head: Default, loss=0.00123161, RMSE_E_per_atom=    0.72 meV, RMSE_F=   24.81 meV / A
+2026-12-11 14:48:50.949 INFO: Epoch 53: head: Default, loss=0.00123061, RMSE_E_per_atom=    0.83 meV, RMSE_F=   24.80 meV / A
+2026-12-11 14:49:00.144 INFO: Epoch 54: head: Default, loss=0.00124614, RMSE_E_per_atom=    0.67 meV, RMSE_F=   24.96 meV / A
+2026-12-11 14:49:09.328 INFO: Epoch 55: head: Default, loss=0.00122990, RMSE_E_per_atom=    0.52 meV, RMSE_F=   24.80 meV / A
+2026-12-11 14:49:18.509 INFO: Epoch 56: head: Default, loss=0.00126445, RMSE_E_per_atom=    0.66 meV, RMSE_F=   25.14 meV / A
+2026-12-11 14:49:27.683 INFO: Epoch 57: head: Default, loss=0.00122918, RMSE_E_per_atom=    0.88 meV, RMSE_F=   24.79 meV / A
+2026-12-11 14:49:36.883 INFO: Epoch 58: head: Default, loss=0.00122387, RMSE_E_per_atom=    0.71 meV, RMSE_F=   24.74 meV / A
+2026-12-11 14:49:46.056 INFO: Epoch 59: head: Default, loss=0.00123735, RMSE_E_per_atom=    0.87 meV, RMSE_F=   24.87 meV / A
+2026-12-11 14:49:46.056 INFO: Changing loss based on Stage Two Weights
+2026-12-11 14:49:55.266 INFO: Epoch 60: head: Default, loss=0.02558096, RMSE_E_per_atom=    8.08 meV, RMSE_F=   25.02 meV / A
+2026-12-11 14:50:04.464 INFO: Epoch 61: head: Default, loss=0.02062473, RMSE_E_per_atom=    6.24 meV, RMSE_F=   25.34 meV / A
+2026-12-11 14:50:13.665 INFO: Epoch 62: head: Default, loss=0.02953155, RMSE_E_per_atom=    8.29 meV, RMSE_F=   28.11 meV / A
+2026-12-11 14:50:22.847 INFO: Epoch 63: head: Default, loss=0.03535110, RMSE_E_per_atom=    9.65 meV, RMSE_F=   28.91 meV / A
+2026-12-11 14:50:32.016 INFO: Epoch 64: head: Default, loss=0.03006975, RMSE_E_per_atom=    8.65 meV, RMSE_F=   27.50 meV / A
+2026-12-11 14:50:41.203 INFO: Epoch 65: head: Default, loss=0.03305677, RMSE_E_per_atom=    9.90 meV, RMSE_F=   25.95 meV / A
+2026-12-11 14:50:50.370 INFO: Epoch 66: head: Default, loss=0.02852278, RMSE_E_per_atom=    8.67 meV, RMSE_F=   25.96 meV / A
+2026-12-11 14:50:59.524 INFO: Epoch 67: head: Default, loss=0.03357616, RMSE_E_per_atom=    9.93 meV, RMSE_F=   26.34 meV / A
+2026-12-11 14:51:08.735 INFO: Epoch 68: head: Default, loss=0.03674182, RMSE_E_per_atom=   10.59 meV, RMSE_F=   26.74 meV / A
+2026-12-11 14:51:17.927 INFO: Epoch 69: head: Default, loss=0.03313836, RMSE_E_per_atom=    9.41 meV, RMSE_F=   27.78 meV / A
+2026-12-11 14:51:27.092 INFO: Epoch 70: head: Default, loss=0.02581973, RMSE_E_per_atom=    6.96 meV, RMSE_F=   28.39 meV / A
+2026-12-11 14:51:36.483 INFO: Epoch 71: head: Default, loss=0.02517018, RMSE_E_per_atom=    7.51 meV, RMSE_F=   26.35 meV / A
+2026-12-11 14:51:45.654 INFO: Epoch 72: head: Default, loss=0.03847318, RMSE_E_per_atom=   10.91 meV, RMSE_F=   27.10 meV / A
+2026-12-11 14:51:54.810 INFO: Epoch 73: head: Default, loss=0.03636337, RMSE_E_per_atom=   10.47 meV, RMSE_F=   26.86 meV / A
+2026-12-11 14:52:03.990 INFO: Epoch 74: head: Default, loss=0.03850532, RMSE_E_per_atom=   10.73 meV, RMSE_F=   27.81 meV / A
+2026-12-11 14:52:13.171 INFO: Epoch 75: head: Default, loss=0.04497433, RMSE_E_per_atom=   12.22 meV, RMSE_F=   27.47 meV / A
+2026-12-11 14:52:22.340 INFO: Epoch 76: head: Default, loss=0.05809610, RMSE_E_per_atom=   14.69 meV, RMSE_F=   27.30 meV / A
+2026-12-11 14:52:31.502 INFO: Epoch 77: head: Default, loss=0.05430402, RMSE_E_per_atom=   14.08 meV, RMSE_F=   27.05 meV / A
+2026-12-11 14:52:40.678 INFO: Epoch 78: head: Default, loss=0.04593542, RMSE_E_per_atom=   12.32 meV, RMSE_F=   27.90 meV / A
+2026-12-11 14:52:49.860 INFO: Epoch 79: head: Default, loss=0.04308153, RMSE_E_per_atom=   11.92 meV, RMSE_F=   27.09 meV / A
+2026-12-11 14:52:59.009 INFO: Epoch 80: head: Default, loss=0.04554944, RMSE_E_per_atom=   12.08 meV, RMSE_F=   28.62 meV / A
+2026-12-11 14:53:08.198 INFO: Epoch 81: head: Default, loss=0.03631131, RMSE_E_per_atom=    9.52 meV, RMSE_F=   30.17 meV / A
+2026-12-11 14:53:17.386 INFO: Epoch 82: head: Default, loss=0.03220139, RMSE_E_per_atom=    8.18 meV, RMSE_F=   30.67 meV / A
+2026-12-11 14:53:26.555 INFO: Epoch 83: head: Default, loss=0.03457479, RMSE_E_per_atom=    8.95 meV, RMSE_F=   30.46 meV / A
+2026-12-11 14:53:35.710 INFO: Epoch 84: head: Default, loss=0.03199011, RMSE_E_per_atom=    8.11 meV, RMSE_F=   30.68 meV / A
+2026-12-11 14:53:44.898 INFO: Epoch 85: head: Default, loss=0.02891382, RMSE_E_per_atom=    6.99 meV, RMSE_F=   30.94 meV / A
+2026-12-11 14:53:54.079 INFO: Epoch 86: head: Default, loss=0.02637444, RMSE_E_per_atom=    6.39 meV, RMSE_F=   30.16 meV / A
+2026-12-11 14:54:03.259 INFO: Epoch 87: head: Default, loss=0.02574439, RMSE_E_per_atom=    6.24 meV, RMSE_F=   29.97 meV / A
+2026-12-11 14:54:12.450 INFO: Epoch 88: head: Default, loss=0.02679824, RMSE_E_per_atom=    7.02 meV, RMSE_F=   29.10 meV / A
+2026-12-11 14:54:21.688 INFO: Epoch 89: head: Default, loss=0.02118135, RMSE_E_per_atom=    4.96 meV, RMSE_F=   28.52 meV / A
+2026-12-11 14:54:30.863 INFO: Epoch 90: head: Default, loss=0.02272835, RMSE_E_per_atom=    5.56 meV, RMSE_F=   28.77 meV / A
+2026-12-11 14:54:40.019 INFO: Epoch 91: head: Default, loss=0.01898691, RMSE_E_per_atom=    3.47 meV, RMSE_F=   28.79 meV / A
+2026-12-11 14:54:49.215 INFO: Epoch 92: head: Default, loss=0.01876062, RMSE_E_per_atom=    3.25 meV, RMSE_F=   28.85 meV / A
+2026-12-11 14:54:58.404 INFO: Epoch 93: head: Default, loss=0.01923127, RMSE_E_per_atom=    3.64 meV, RMSE_F=   28.79 meV / A
+2026-12-11 14:55:07.598 INFO: Epoch 94: head: Default, loss=0.01730090, RMSE_E_per_atom=    1.46 meV, RMSE_F=   29.05 meV / A
+2026-12-11 14:55:16.769 INFO: Epoch 95: head: Default, loss=0.01832850, RMSE_E_per_atom=    1.75 meV, RMSE_F=   29.77 meV / A
+2026-12-11 14:55:25.985 INFO: Epoch 96: head: Default, loss=0.01851410, RMSE_E_per_atom=    1.73 meV, RMSE_F=   29.93 meV / A
+2026-12-11 14:55:35.182 INFO: Epoch 97: head: Default, loss=0.02127790, RMSE_E_per_atom=    2.98 meV, RMSE_F=   31.23 meV / A
+2026-12-11 14:55:44.371 INFO: Epoch 98: head: Default, loss=0.02421507, RMSE_E_per_atom=    3.01 meV, RMSE_F=   33.47 meV / A
+2026-12-11 14:55:53.537 INFO: Epoch 99: head: Default, loss=0.02185728, RMSE_E_per_atom=    3.01 meV, RMSE_F=   31.66 meV / A
+2026-12-11 14:55:53.537 INFO: Training complete
+2026-12-11 14:55:53.537 INFO: 
+2026-12-11 14:55:53.537 INFO: ===========RESULTS===========
+2026-12-11 14:55:53.543 INFO: Loading checkpoint: finetune/checkpoints/matpes-pbe-ft_run-1_epoch-58.pt
+.venv/lib/python3.12/site-packages/mace/tools/checkpoint.py:195: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  torch.load(f=checkpoint_info.path, map_location=device),
+2026-12-11 14:55:53.549 INFO: Loaded Stage one model from epoch 58 for evaluation
+2026-12-11 14:55:53.549 INFO: Saving model to finetune/checkpoints/matpes-pbe-ft_run-1.model
+.venv/lib/python3.12/site-packages/mace/cli/run_train.py:88: FutureWarning: MACE v1.0 removes the _compiled.model / _stagetwo_compiled.model side artifacts: a deliberate, recorded removal: v1 checkpoints are neutral-format only and deployment artifacts come solely from the v1 export command. See the MACE v1.0 migration guide.
+  run(args)
+2026-12-11 14:55:53.598 WARNING: MACE v1.0 removes the _compiled.model / _stagetwo_compiled.model side artifacts: a deliberate, recorded removal: v1 checkpoints are neutral-format only and deployment artifacts come solely from the v1 export command. See the MACE v1.0 migration guide.
+2026-12-11 14:55:53.598 INFO: Compiling model, saving metadata to finetune/matpes-pbe-ft_compiled.model
+.venv/lib/python3.12/site-packages/torch/jit/_trace.py:1145: FutureWarning: `torch.jit.trace_method` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+2026-12-11 14:55:53.810 INFO: Computing metrics for training, validation, and test sets
+2026-12-11 14:55:53.810 INFO: Skipping evaluation for heads: ['pt_head']
+2026-12-11 14:55:53.811 INFO: Evaluating train_Default ...
+2026-12-11 14:55:56.476 INFO: Evaluating valid_Default ...
+2026-12-11 14:55:56.808 INFO: Error-table on TRAIN and VALID:
++---------------+---------------------+------------------+-------------------+
+|  config_type  | RMSE E / meV / atom | RMSE F / meV / A | relative F RMSE % |
++---------------+---------------------+------------------+-------------------+
+| train_Default |            2.1      |         13.3     |          0.97     |
+| valid_Default |            0.7      |         24.7     |          1.88     |
++---------------+---------------------+------------------+-------------------+
+2026-12-11 14:55:56.808 INFO: Evaluating Default_Default_Default ...
+2026-12-11 14:55:57.689 INFO: Error-table on TEST:
++-------------------------+---------------------+------------------+-------------------+
+|       config_type       | RMSE E / meV / atom | RMSE F / meV / A | relative F RMSE % |
++-------------------------+---------------------+------------------+-------------------+
+| Default_Default_Default |            1.3      |         72.6     |          4.53     |
++-------------------------+---------------------+------------------+-------------------+
+2026-12-11 14:56:01.996 INFO: Loading checkpoint: finetune/checkpoints/matpes-pbe-ft_run-1_epoch-94_swa.pt
+.venv/lib/python3.12/site-packages/mace/tools/checkpoint.py:195: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  torch.load(f=checkpoint_info.path, map_location=device),
+2026-12-11 14:56:02.010 INFO: Loaded Stage two model from epoch 94 for evaluation
+2026-12-11 14:56:02.010 INFO: Saving model to finetune/checkpoints/matpes-pbe-ft_run-1_stagetwo.model
+.venv/lib/python3.12/site-packages/torch/jit/_serialization.py:89: FutureWarning: `torch.jit.save` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+.venv/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+2026-12-11 14:56:02.059 INFO: Compiling model, saving metadata finetune/matpes-pbe-ft_stagetwo_compiled.model
+.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+.venv/lib/python3.12/site-packages/torch/jit/_trace.py:1145: FutureWarning: `torch.jit.trace_method` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+~/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/ast.py:407: UserWarning: The TorchScript type system doesn't support instance-level annotations on empty non-base types in `__init__`. Instead, either 1) use a type annotation in the class body, or 2) wrap the type in `torch.jit.Attribute`.
+  return visitor(node)
+2026-12-11 14:56:02.248 INFO: Computing metrics for training, validation, and test sets
+2026-12-11 14:56:02.248 INFO: Skipping evaluation for heads: ['pt_head']
+2026-12-11 14:56:02.248 INFO: Evaluating train_Default ...
+.venv/lib/python3.12/site-packages/torch/utils/data/dataloader.py:759: UserWarning: 'pin_memory' argument is set as true but not supported on MPS now, device pinned memory won't be used.
+  super().__init__(loader)
+2026-12-11 14:56:04.920 INFO: Evaluating valid_Default ...
+2026-12-11 14:56:05.215 INFO: Error-table on TRAIN and VALID:
++---------------+---------------------+------------------+-------------------+
+|  config_type  | RMSE E / meV / atom | RMSE F / meV / A | relative F RMSE % |
++---------------+---------------------+------------------+-------------------+
+| train_Default |            3.3      |         22.7     |          1.62     |
+| valid_Default |            1.5      |         29.0     |          2.20     |
++---------------+---------------------+------------------+-------------------+
+2026-12-11 14:56:05.215 INFO: Evaluating Default_Default_Default ...
+2026-12-11 14:56:06.064 INFO: Error-table on TEST:
++-------------------------+---------------------+------------------+-------------------+
+|       config_type       | RMSE E / meV / atom | RMSE F / meV / A | relative F RMSE % |
++-------------------------+---------------------+------------------+-------------------+
+| Default_Default_Default |            2.5      |         79.0     |          4.93     |
++-------------------------+---------------------+------------------+-------------------+
+2026-12-11 14:56:10.141 INFO: Done

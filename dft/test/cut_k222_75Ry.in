@@ -1,0 +1,59 @@
+&CONTROL
+  calculation = 'scf'
+  prefix = 'cut_k222_75Ry'
+  pseudo_dir = './pseudo'
+  outdir = './tmp/cut_k222_75Ry'
+  tprnfor = .true.
+  tstress = .true.
+  disk_io = 'none'
+/
+&SYSTEM
+  ibrav = 0
+  nat = 20
+  ntyp = 4
+  ecutwfc = 75
+  ecutrho = 600
+  nspin = 2
+  starting_magnetization(2) = 0.5
+  starting_magnetization(3) = -0.5
+  occupations = 'smearing'
+  smearing = 'gaussian'
+  degauss = 0.005
+/
+&ELECTRONS
+  conv_thr = 1.0d-8
+  mixing_beta = 0.3
+  electron_maxstep = 200
+/
+ATOMIC_SPECIES
+  La 138.905 La.pbe-spfn-kjpaw_psl.1.0.0.UPF
+  Cr1 51.996 Cr.pbe-spn-kjpaw_psl.1.0.0.UPF
+  Cr2 51.996 Cr.pbe-spn-kjpaw_psl.1.0.0.UPF
+  O 15.999 O.pbe-n-kjpaw_psl.1.0.0.UPF
+CELL_PARAMETERS angstrom
+  0.00000098 5.49998017 0.00000907
+  -0.00000555 -0.00001284 7.78069291
+  5.54297098 -0.00000099 0.00000395
+ATOMIC_POSITIONS angstrom
+  La  0.26460813 5.58232911 1.89894705
+  La  3.06310051 2.72003621 1.94798959
+  La  2.58896714 2.57459431 5.65388509
+  La  5.34441298 -0.02166503 5.84873653
+  Cr1 2.65923092 -0.03991536 3.69067606
+  Cr1 0.03247328 2.75609202 7.81496615
+  Cr2 0.09165975 2.70460515 3.83584332
+  Cr2 2.66596540 5.49651196 -0.16683680
+  O   2.91674639 4.96201439 5.79580251
+  O   0.25020305 3.20316984 5.84346036
+  O   5.42656073 2.31332383 1.90127476
+  O   2.62730643 0.58947359 2.01899306
+  O   3.83566461 1.52354352 4.09961580
+  O   1.12056173 1.17025317 7.49407124
+  O   4.48939504 4.30286844 3.66523925
+  O   1.48101191 3.92555013 0.27478732
+  O   1.60022682 4.02098698 3.59759170
+  O   4.32303867 4.21982547 0.29449955
+  O   1.17891429 1.13041758 4.20400725
+  O   3.88644748 1.46173206 7.22570950
+K_POINTS automatic
+  2 2 2 0 0 0

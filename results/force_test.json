@@ -1,0 +1,209 @@
+[
+ {
+  "source": "Alexandria PBE, PBE+U 3.7",
+  "relation": "may be in MACE-MP (sAlex); not in CHGNet",
+  "frames": 29,
+  "formulas": [
+   "CrO3Y"
+  ],
+  "dft_mean_abs_force": 0.01710793903448276,
+  "dft_max_abs_force": 0.27084416999999994,
+  "mace-mp medium-mpa-0": {
+   "force_mae": 0.01652019692639966,
+   "force_rmse": 0.021276895252471475
+  },
+  "mace-matpes-pbe-0": {
+   "force_mae": 0.031128140091946636,
+   "force_rmse": 0.04518754360679091
+  },
+  "chgnet 0.3.0": {
+   "force_mae": 0.025179762444799993,
+   "force_rmse": 0.03422219039395603
+  }
+ },
+ {
+  "source": "Alexandria, PBEsol",
+  "relation": "independent, other functional",
+  "frames": 102,
+  "formulas": [
+   "CaCrO3",
+   "CrLaO3",
+   "CrO3Y"
+  ],
+  "dft_mean_abs_force": 0.021073661058333335,
+  "dft_max_abs_force": 0.9675241999999998,
+  "mace-mp medium-mpa-0": {
+   "force_mae": 0.0887363295843202,
+   "force_rmse": 0.16163266819902442
+  },
+  "mace-matpes-pbe-0": {
+   "force_mae": 0.02621293656443865,
+   "force_rmse": 0.049617344897598184
+  },
+  "chgnet 0.3.0": {
+   "force_mae": 0.09277723653743979,
+   "force_rmse": 0.1822000874000476
+  }
+ },
+ {
+  "source": "Alexandria, SCAN",
+  "relation": "independent, other functional",
+  "frames": 5,
+  "formulas": [
+   "CaCrO3",
+   "CrLaO3",
+   "CrO3Y"
+  ],
+  "dft_mean_abs_force": 0.02602721025,
+  "dft_max_abs_force": 0.12203345,
+  "mace-mp medium-mpa-0": {
+   "force_mae": 0.07721971234617779,
+   "force_rmse": 0.1329963737776449
+  },
+  "mace-matpes-pbe-0": {
+   "force_mae": 0.031122533394120074,
+   "force_rmse": 0.052172187121145984
+  },
+  "chgnet 0.3.0": {
+   "force_mae": 0.07705229475514491,
+   "force_rmse": 0.14674481746986578
+  }
+ },
+ {
+  "source": "Dallmann et al., functional not recorded",
+  "relation": "independent",
+  "frames": 13,
+  "formulas": [
+   "CrLaO3"
+  ],
+  "dft_mean_abs_force": 0.015151073873015872,
+  "dft_max_abs_force": 0.08126755,
+  "mace-mp medium-mpa-0": {
+   "force_mae": 0.02430269555357882,
+   "force_rmse": 0.03596657705413546
+  },
+  "mace-matpes-pbe-0": {
+   "force_mae": 0.01593367145096077,
+   "force_rmse": 0.023017933977957216
+  },
+  "chgnet 0.3.0": {
+   "force_mae": 0.013438423596821191,
+   "force_rmse": 0.02056657566696618
+  }
+ },
+ {
+  "source": "D\u00f6hn et al., PBE+U 3.7",
+  "relation": "independent, same functional as MACE-MP and CHGNet",
+  "frames": 12,
+  "formulas": [
+   "CaCrO3"
+  ],
+  "dft_mean_abs_force": 0.0032166214285714286,
+  "dft_max_abs_force": 0.167926,
+  "mace-mp medium-mpa-0": {
+   "force_mae": 0.025545294211483324,
+   "force_rmse": 0.07312255234287161
+  },
+  "mace-matpes-pbe-0": {
+   "force_mae": 0.08813941666202627,
+   "force_rmse": 0.14553309837605105
+  },
+  "chgnet 0.3.0": {
+   "force_mae": 0.019439643344196792,
+   "force_rmse": 0.04256254513124614
+  }
+ },
+ {
+  "source": "LOBSTER database, PBE+U 3.7",
+  "relation": "new calculation on Materials Project structures",
+  "frames": 2,
+  "formulas": [
+   "CrLaO3",
+   "CrO3Y"
+  ],
+  "dft_mean_abs_force": 0.0570647045,
+  "dft_max_abs_force": 0.20042399,
+  "mace-mp medium-mpa-0": {
+   "force_mae": 0.0148596457605128,
+   "force_rmse": 0.023470886271109666
+  },
+  "mace-matpes-pbe-0": {
+   "force_mae": 0.04961820109516632,
+   "force_rmse": 0.0676547901650668
+  },
+  "chgnet 0.3.0": {
+   "force_mae": 0.02371521789537254,
+   "force_rmse": 0.03661991035115817
+  }
+ },
+ {
+  "source": "Materials Project, PBE+U 3.7",
+  "relation": "training data of MACE-MP and CHGNet",
+  "frames": 28,
+  "formulas": [
+   "CaCrO3",
+   "CrLaO3",
+   "CrO3Y"
+  ],
+  "dft_mean_abs_force": 0.060289539722772276,
+  "dft_max_abs_force": 1.06139921,
+  "mace-mp medium-mpa-0": {
+   "force_mae": 0.029700415037783166,
+   "force_rmse": 0.07398620629378727
+  },
+  "mace-matpes-pbe-0": {
+   "force_mae": 0.050119953919382884,
+   "force_rmse": 0.1007362449496952
+  },
+  "chgnet 0.3.0": {
+   "force_mae": 0.02887116079804748,
+   "force_rmse": 0.0710824221928923
+  }
+ },
+ {
+  "source": "Zhao et al., PBE+U (Cr U = 2 to 3)",
+  "relation": "independent, other U",
+  "frames": 6,
+  "formulas": [
+   "CaCrO3",
+   "CrLaO3",
+   "CrO3Y"
+  ],
+  "dft_mean_abs_force": 0.04727173161538462,
+  "dft_max_abs_force": 0.34731992999999994,
+  "mace-mp medium-mpa-0": {
+   "force_mae": 0.07798040327710865,
+   "force_rmse": 0.12104996104002061
+  },
+  "mace-matpes-pbe-0": {
+   "force_mae": 0.050781619496374636,
+   "force_rmse": 0.08076324977641142
+  },
+  "chgnet 0.3.0": {
+   "force_mae": 0.07022644041163503,
+   "force_rmse": 0.10759717764785888
+  }
+ },
+ {
+  "source": "Zongguo Wang, PBE without U",
+  "relation": "independent, same functional as MACE-MatPES",
+  "frames": 24,
+  "formulas": [
+   "CrLaO3"
+  ],
+  "dft_mean_abs_force": 0.02485592530555555,
+  "dft_max_abs_force": 0.31796988000000004,
+  "mace-mp medium-mpa-0": {
+   "force_mae": 0.005130561223090487,
+   "force_rmse": 0.01284839903491858
+  },
+  "mace-matpes-pbe-0": {
+   "force_mae": 0.0035061255755457705,
+   "force_rmse": 0.008799582866989375
+  },
+  "chgnet 0.3.0": {
+   "force_mae": 0.011786410364703946,
+   "force_rmse": 0.031721654472098876
+  }
+ }
+]

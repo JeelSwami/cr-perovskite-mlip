@@ -1,0 +1,348 @@
+[
+ {
+  "compound": "LaCrO3",
+  "kind": "all",
+  "frames": 35,
+  "dft_mean_abs_force": 0.7606370439758697,
+  "dft_max_abs_force": 14.658327320376555,
+  "mace-mp medium-mpa-0": {
+   "force_mae": 0.1778201137659907,
+   "force_rmse": 0.28819209283780944,
+   "rel_energy_mae_meV_atom": 12.8800775984716
+  },
+  "mace-matpes-pbe-0": {
+   "force_mae": 0.1505194206623405,
+   "force_rmse": 0.2329843175717406,
+   "rel_energy_mae_meV_atom": 25.000860101672433
+  },
+  "chgnet 0.3.0": {
+   "force_mae": 0.168523240460805,
+   "force_rmse": 0.2504104814764226,
+   "rel_energy_mae_meV_atom": 20.046822330398804
+  }
+ },
+ {
+  "compound": "LaCrO3",
+  "kind": "eq",
+  "frames": 1,
+  "dft_mean_abs_force": 0.03715944265152374,
+  "dft_max_abs_force": 0.08822997608268676,
+  "mace-mp medium-mpa-0": {
+   "force_mae": 0.07071467289327468,
+   "force_rmse": 0.10221500768613731
+  },
+  "mace-matpes-pbe-0": {
+   "force_mae": 0.0357139454804679,
+   "force_rmse": 0.04793692738900544
+  },
+  "chgnet 0.3.0": {
+   "force_mae": 0.06308067438831964,
+   "force_rmse": 0.08712099505717504
+  }
+ },
+ {
+  "compound": "LaCrO3",
+  "kind": "rattle 0.03",
+  "frames": 5,
+  "dft_mean_abs_force": 0.2942158753141277,
+  "dft_max_abs_force": 1.3128088736970036,
+  "mace-mp medium-mpa-0": {
+   "force_mae": 0.10438839042093122,
+   "force_rmse": 0.12979949340727048,
+   "rel_energy_mae_meV_atom": 3.3754671874540065
+  },
+  "mace-matpes-pbe-0": {
+   "force_mae": 0.09562293511462584,
+   "force_rmse": 0.1215673957344415,
+   "rel_energy_mae_meV_atom": 4.406446771829664
+  },
+  "chgnet 0.3.0": {
+   "force_mae": 0.11039780183754819,
+   "force_rmse": 0.1356964983014937,
+   "rel_energy_mae_meV_atom": 4.78224070877431
+  }
+ },
+ {
+  "compound": "LaCrO3",
+  "kind": "rattle 0.06",
+  "frames": 5,
+  "dft_mean_abs_force": 0.7057899018350646,
+  "dft_max_abs_force": 3.15731391072813,
+  "mace-mp medium-mpa-0": {
+   "force_mae": 0.16218103325179722,
+   "force_rmse": 0.2118675519354908,
+   "rel_energy_mae_meV_atom": 6.7249736982962105
+  },
+  "mace-matpes-pbe-0": {
+   "force_mae": 0.181971497248455,
+   "force_rmse": 0.244200296416978,
+   "rel_energy_mae_meV_atom": 19.33277504271196
+  },
+  "chgnet 0.3.0": {
+   "force_mae": 0.1694669163799135,
+   "force_rmse": 0.215960407585817,
+   "rel_energy_mae_meV_atom": 15.48286581770384
+  }
+ },
+ {
+  "compound": "LaCrO3",
+  "kind": "rattle 0.1",
+  "frames": 5,
+  "dft_mean_abs_force": 1.1722826498863834,
+  "dft_max_abs_force": 5.552245083402715,
+  "mace-mp medium-mpa-0": {
+   "force_mae": 0.2552902349551536,
+   "force_rmse": 0.3512549445576098,
+   "rel_energy_mae_meV_atom": 4.757766029859489
+  },
+  "mace-matpes-pbe-0": {
+   "force_mae": 0.24161682125410253,
+   "force_rmse": 0.3221534415757258,
+   "rel_energy_mae_meV_atom": 39.82686957803523
+  },
+  "chgnet 0.3.0": {
+   "force_mae": 0.22128412860691693,
+   "force_rmse": 0.27678494816127985,
+   "rel_energy_mae_meV_atom": 29.895987146265313
+  }
+ },
+ {
+  "compound": "LaCrO3",
+  "kind": "rattle 0.15",
+  "frames": 5,
+  "dft_mean_abs_force": 2.160926554187114,
+  "dft_max_abs_force": 14.658327320376555,
+  "mace-mp medium-mpa-0": {
+   "force_mae": 0.4271767839055547,
+   "force_rmse": 0.586281862157541,
+   "rel_energy_mae_meV_atom": 36.35984965769783
+  },
+  "mace-matpes-pbe-0": {
+   "force_mae": 0.23911016355175727,
+   "force_rmse": 0.36580751133018813,
+   "rel_energy_mae_meV_atom": 74.92074364944727
+  },
+  "chgnet 0.3.0": {
+   "force_mae": 0.3658375116938216,
+   "force_rmse": 0.4870637843102742,
+   "rel_energy_mae_meV_atom": 42.99699038396341
+  }
+ },
+ {
+  "compound": "LaCrO3",
+  "kind": "strain_rattle",
+  "frames": 8,
+  "dft_mean_abs_force": 0.5800451037220912,
+  "dft_max_abs_force": 3.9985066171020422,
+  "mace-mp medium-mpa-0": {
+   "force_mae": 0.12223372901112747,
+   "force_rmse": 0.15296141508335553,
+   "rel_energy_mae_meV_atom": 11.29214771569731
+  },
+  "mace-matpes-pbe-0": {
+   "force_mae": 0.1531918610093383,
+   "force_rmse": 0.2004949470827044,
+   "rel_energy_mae_meV_atom": 15.400072664243147
+  },
+  "chgnet 0.3.0": {
+   "force_mae": 0.14018300878074041,
+   "force_rmse": 0.17511968077982126,
+   "rel_energy_mae_meV_atom": 17.921500983937744
+  }
+ },
+ {
+  "compound": "LaCrO3",
+  "kind": "volume",
+  "frames": 6,
+  "dft_mean_abs_force": 0.046450226768956784,
+  "dft_max_abs_force": 0.22542378365858598,
+  "mace-mp medium-mpa-0": {
+   "force_mae": 0.07165621069336595,
+   "force_rmse": 0.1041451624357043,
+   "rel_energy_mae_meV_atom": 15.249195625986367
+  },
+  "mace-matpes-pbe-0": {
+   "force_mae": 0.035887300630340006,
+   "force_rmse": 0.051516227293844266,
+   "rel_energy_mae_meV_atom": 5.732414488799502
+  },
+  "chgnet 0.3.0": {
+   "force_mae": 0.06313947981715501,
+   "force_rmse": 0.08878500300978188,
+   "rel_energy_mae_meV_atom": 12.07158851308717
+  }
+ },
+ {
+  "compound": "YCrO3",
+  "kind": "all",
+  "frames": 35,
+  "dft_mean_abs_force": 0.8466802068312723,
+  "dft_max_abs_force": 15.397028912763075,
+  "mace-mp medium-mpa-0": {
+   "force_mae": 0.193543936859022,
+   "force_rmse": 0.3023356751014856,
+   "rel_energy_mae_meV_atom": 18.203790820039735
+  },
+  "mace-matpes-pbe-0": {
+   "force_mae": 0.2536211620369506,
+   "force_rmse": 0.37601538264337575,
+   "rel_energy_mae_meV_atom": 43.51640417459864
+  },
+  "chgnet 0.3.0": {
+   "force_mae": 0.16069654841674985,
+   "force_rmse": 0.23971131071059182,
+   "rel_energy_mae_meV_atom": 11.245799782727564
+  }
+ },
+ {
+  "compound": "YCrO3",
+  "kind": "eq",
+  "frames": 1,
+  "dft_mean_abs_force": 0.05729791669467487,
+  "dft_max_abs_force": 0.1335580105955248,
+  "mace-mp medium-mpa-0": {
+   "force_mae": 0.07511519932077008,
+   "force_rmse": 0.1015660934846734
+  },
+  "mace-matpes-pbe-0": {
+   "force_mae": 0.05711801145601538,
+   "force_rmse": 0.07749257818352069
+  },
+  "chgnet 0.3.0": {
+   "force_mae": 0.0680729153886275,
+   "force_rmse": 0.09037197147276274
+  }
+ },
+ {
+  "compound": "YCrO3",
+  "kind": "rattle 0.03",
+  "frames": 5,
+  "dft_mean_abs_force": 0.42133794847024736,
+  "dft_max_abs_force": 1.8489982969157899,
+  "mace-mp medium-mpa-0": {
+   "force_mae": 0.11032138473934748,
+   "force_rmse": 0.13134834548039054,
+   "rel_energy_mae_meV_atom": 2.0166754881650206
+  },
+  "mace-matpes-pbe-0": {
+   "force_mae": 0.20477422243497623,
+   "force_rmse": 0.25035720564797154,
+   "rel_energy_mae_meV_atom": 8.926622690048802
+  },
+  "chgnet 0.3.0": {
+   "force_mae": 0.09989504826911717,
+   "force_rmse": 0.11930585160471352,
+   "rel_energy_mae_meV_atom": 1.8587226068113694
+  }
+ },
+ {
+  "compound": "YCrO3",
+  "kind": "rattle 0.06",
+  "frames": 5,
+  "dft_mean_abs_force": 0.7254271093207196,
+  "dft_max_abs_force": 2.8121322555819055,
+  "mace-mp medium-mpa-0": {
+   "force_mae": 0.1660999684979673,
+   "force_rmse": 0.22291732369930442,
+   "rel_energy_mae_meV_atom": 4.428787006431989
+  },
+  "mace-matpes-pbe-0": {
+   "force_mae": 0.30186293404555403,
+   "force_rmse": 0.3914052015803453,
+   "rel_energy_mae_meV_atom": 28.20225941831751
+  },
+  "chgnet 0.3.0": {
+   "force_mae": 0.1384940468587547,
+   "force_rmse": 0.16858042968575204,
+   "rel_energy_mae_meV_atom": 8.396117041574769
+  }
+ },
+ {
+  "compound": "YCrO3",
+  "kind": "rattle 0.1",
+  "frames": 5,
+  "dft_mean_abs_force": 1.3545655276480701,
+  "dft_max_abs_force": 7.426676732789946,
+  "mace-mp medium-mpa-0": {
+   "force_mae": 0.3124456833404534,
+   "force_rmse": 0.4454615064731926,
+   "rel_energy_mae_meV_atom": 29.062321516829215
+  },
+  "mace-matpes-pbe-0": {
+   "force_mae": 0.3768346987566152,
+   "force_rmse": 0.49270427010269957,
+   "rel_energy_mae_meV_atom": 72.65911684490867
+  },
+  "chgnet 0.3.0": {
+   "force_mae": 0.23311902173773036,
+   "force_rmse": 0.31184841708111805,
+   "rel_energy_mae_meV_atom": 12.148680169193327
+  }
+ },
+ {
+  "compound": "YCrO3",
+  "kind": "rattle 0.15",
+  "frames": 5,
+  "dft_mean_abs_force": 2.304248147346332,
+  "dft_max_abs_force": 15.397028912763075,
+  "mace-mp medium-mpa-0": {
+   "force_mae": 0.4046409274946508,
+   "force_rmse": 0.5402915975049956,
+   "rel_energy_mae_meV_atom": 53.702091561135745
+  },
+  "mace-matpes-pbe-0": {
+   "force_mae": 0.38469229856086107,
+   "force_rmse": 0.5714085494198082,
+   "rel_energy_mae_meV_atom": 127.90941391734556
+  },
+  "chgnet 0.3.0": {
+   "force_mae": 0.35221174936289584,
+   "force_rmse": 0.45831047732720076,
+   "rel_energy_mae_meV_atom": 12.700710420886097
+  }
+ },
+ {
+  "compound": "YCrO3",
+  "kind": "strain_rattle",
+  "frames": 8,
+  "dft_mean_abs_force": 0.6466511300199806,
+  "dft_max_abs_force": 3.129979741689551,
+  "mace-mp medium-mpa-0": {
+   "force_mae": 0.159204034511074,
+   "force_rmse": 0.20617299975962028,
+   "rel_energy_mae_meV_atom": 7.154524001647733
+  },
+  "mace-matpes-pbe-0": {
+   "force_mae": 0.2664700321889767,
+   "force_rmse": 0.3494148465111994,
+   "rel_energy_mae_meV_atom": 25.057136418993544
+  },
+  "chgnet 0.3.0": {
+   "force_mae": 0.12823365946722362,
+   "force_rmse": 0.15810530635326922,
+   "rel_energy_mae_meV_atom": 14.622300207514538
+  }
+ },
+ {
+  "compound": "YCrO3",
+  "kind": "volume",
+  "frames": 6,
+  "dft_mean_abs_force": 0.06256776971886063,
+  "dft_max_abs_force": 0.25269444644908096,
+  "mace-mp medium-mpa-0": {
+   "force_mae": 0.07629174904905202,
+   "force_rmse": 0.10197105114924636,
+   "rel_energy_mae_meV_atom": 19.273886334226553
+  },
+  "mace-matpes-pbe-0": {
+   "force_mae": 0.05784027222256823,
+   "force_rmse": 0.08177606437194532,
+   "rel_energy_mae_meV_atom": 15.102264371883814
+  },
+  "chgnet 0.3.0": {
+   "force_mae": 0.06863961205288958,
+   "force_rmse": 0.09420868560989329,
+   "rel_energy_mae_meV_atom": 14.976273293382173
+  }
+ }
+]

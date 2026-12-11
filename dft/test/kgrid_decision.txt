@@ -1,0 +1,1 @@
+3x2x3 vs 4x3x4: force diff mean 0.0017, max 0.0085 eV/A -> use 3x2x3

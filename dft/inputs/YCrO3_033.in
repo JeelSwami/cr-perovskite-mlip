@@ -1,0 +1,59 @@
+&CONTROL
+  calculation = 'scf'
+  prefix = 'YCrO3_033'
+  pseudo_dir = './pseudo'
+  outdir = './tmp/YCrO3_033'
+  tprnfor = .true.
+  tstress = .true.
+  disk_io = 'none'
+/
+&SYSTEM
+  ibrav = 0
+  nat = 20
+  ntyp = 4
+  ecutwfc = 60
+  ecutrho = 480
+  nspin = 2
+  starting_magnetization(2) = 0.5
+  starting_magnetization(3) = -0.5
+  occupations = 'smearing'
+  smearing = 'gaussian'
+  degauss = 0.005
+/
+&ELECTRONS
+  conv_thr = 1.0d-8
+  mixing_beta = 0.3
+  electron_maxstep = 200
+/
+ATOMIC_SPECIES
+  Y 88.906 Y.pbe-spn-kjpaw_psl.1.0.0.UPF
+  Cr1 51.996 Cr.pbe-spn-kjpaw_psl.1.0.0.UPF
+  Cr2 51.996 Cr.pbe-spn-kjpaw_psl.1.0.0.UPF
+  O 15.999 O.pbe-n-kjpaw_psl.1.0.0.UPF
+CELL_PARAMETERS angstrom
+  5.20236023 -0.00000371 0.00001832
+  0.00000394 5.52770301 -0.00001083
+  -0.00002650 0.00001474 7.52567612
+ATOMIC_POSITIONS angstrom
+  Y   0.15296082 5.19354787 5.72410360
+  Y   2.59779602 3.25599128 2.21759659
+  Y   2.36794104 2.64208085 5.64778957
+  Y   5.24341480 0.27354267 1.88602823
+  Cr2 2.34708373 -0.04174828 3.93184883
+  Cr2 0.16006177 2.72016985 0.03073638
+  Cr1 0.16307906 2.81718941 3.77389163
+  Cr1 2.91829165 5.54216696 0.02933170
+  O   0.48902221 2.58832413 1.81862524
+  O   3.28370185 0.12574243 5.56451610
+  O   2.12769796 5.48274566 1.78682375
+  O   4.90501966 2.83197839 5.65591266
+  O   3.57040410 1.52017134 3.23974599
+  O   1.11227226 0.91278172 4.31534356
+  O   4.11583447 4.48955487 0.28543229
+  O   1.83127197 4.07575602 7.14008659
+  O   1.53308643 4.00680321 3.92546820
+  O   4.02136116 4.21586461 3.35546302
+  O   0.75570049 1.05962652 7.06049064
+  O   3.51637990 1.82291472 0.23897751
+K_POINTS automatic
+  3 3 2 0 0 0

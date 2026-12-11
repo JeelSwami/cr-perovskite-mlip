@@ -1,0 +1,27 @@
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+Using medium MPA-0 model as default MACE-MP model, to use previous (before 3.10) default model please specify 'medium' as model argument
+Using Materials Project MACE for MACECalculator with ~/.cache/mace/macempa0mediummodel
+Using float64 for MACECalculator, which is slower but more accurate. Recommended for geometry optimization.
+LaCrO3  mace-mp medium-mpa-0   fixed-shape a=5.6167 (DFT 5.6093)  Cr-O ax=2.0272 (2.0254)  angle ax=153.62 (159.512) eq=153.56 (159.249)  | free a,b,c=5.6256,7.8973,5.5665
+Using model under Academic Software License (ASL) license, see https://github.com/gabor1/ASL 
+ To use this model you accept the terms of the license.
+Using Materials Project MACE for MACECalculator with ~/.cache/mace/MACEmatpespbeomatftmodel
+Using float64 for MACECalculator, which is slower but more accurate. Recommended for geometry optimization.
+LaCrO3  mace-matpes-pbe-0      fixed-shape a=5.5398 (DFT 5.6093)  Cr-O ax=1.9885 (2.0254)  angle ax=156.48 (159.512) eq=156.04 (159.249)  | free a,b,c=5.5430,7.7807,5.5000
+CHGNet v0.3.0 initialized with 412,525 parameters
+CHGNet will run on mps
+CHGNet will run on cpu
+LaCrO3  chgnet 0.3.0           fixed-shape a=5.6154 (DFT 5.6093)  Cr-O ax=2.0283 (2.0254)  angle ax=153.24 (159.512) eq=154.11 (159.249)  | free a,b,c=5.6197,7.8929,5.5680  | Cr moment=3.00
+Using medium MPA-0 model as default MACE-MP model, to use previous (before 3.10) default model please specify 'medium' as model argument
+Using Materials Project MACE for MACECalculator with ~/.cache/mace/macempa0mediummodel
+Using float64 for MACECalculator, which is slower but more accurate. Recommended for geometry optimization.
+YCrO3   mace-mp medium-mpa-0   fixed-shape a=5.4810 (DFT 5.5564)  Cr-O ax=2.0310 (2.0449)  angle ax=143.00 (145.43) eq=145.22 (147.396)  | free a,b,c=5.6154,7.6757,5.3198
+Using model under Academic Software License (ASL) license, see https://github.com/gabor1/ASL 
+ To use this model you accept the terms of the license.
+Using Materials Project MACE for MACECalculator with ~/.cache/mace/MACEmatpespbeomatftmodel
+Using float64 for MACECalculator, which is slower but more accurate. Recommended for geometry optimization.
+YCrO3   mace-matpes-pbe-0      fixed-shape a=5.3768 (DFT 5.5564)  Cr-O ax=1.9855 (2.0449)  angle ax=144.21 (145.43) eq=145.47 (147.396)  | free a,b,c=5.5277,7.5257,5.2024
+CHGNet v0.3.0 initialized with 412,525 parameters
+CHGNet will run on mps
+CHGNet will run on cpu
+YCrO3   chgnet 0.3.0           fixed-shape a=5.4837 (DFT 5.5564)  Cr-O ax=2.0322 (2.0449)  angle ax=142.96 (145.43) eq=145.36 (147.396)  | free a,b,c=5.6215,7.6720,5.3226  | Cr moment=2.97
