@@ -5,3 +5,5 @@ __pycache__/
 finetune/
 dft/tmp/
 notes-private.md
+dft/pseudo/
+dft/pseudo_gbrv/

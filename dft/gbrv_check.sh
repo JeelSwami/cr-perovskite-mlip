@@ -1,6 +1,6 @@
 #!/bin/zsh
 # Independent check of the PAW runs: same frames, GBRV ultrasoft pseudopotentials
-# (pseudo_gbrv/, from www.physics.rutgers.edu/gbrv). Per compound: relaxed cell,
+# (pseudo_gbrv/, fetched by fetch_pseudo.sh). Per compound: relaxed cell,
 # six volume frames, five 0.03 Å rattles. Cutoff 40/200 Ry (GBRV recommendation),
 # or 55/275 Ry if one frame differs by more than 0.01 eV/Å between the two.
 # Run from dft/. Outputs in gbrv/.
